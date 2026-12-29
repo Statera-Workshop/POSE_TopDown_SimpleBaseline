@@ -1,0 +1,32 @@
+{
+  "model": "po_simplebaseline_s780",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "PCK_0.1",
+  "value": 0.9993990659713745,
+  "baseline": 0.6123046875,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8123
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 00:09:28",
+  "extra": {
+    "params": 2278029,
+    "data": "synthetic articulated figures",
+    "light_reimplementation": true,
+    "seed": 780,
+    "bs": 32,
+    "train_min": 1.3,
+    "pck_005": 0.9981220364570618,
+    "mean_pose_pck": 0.6123046875,
+    "peak_vram_gb": 0.38,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.27666531233116987,
+  "last10_loss": 0.009886037254473195,
+  "steps": 8000,
+  "gpu_h": 0.021,
+  "end": "2026-12-30 00:10:44"
+}
