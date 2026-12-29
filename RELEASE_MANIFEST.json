@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_simplebaseline_model.pth",
+      "run": "po_simplebaseline",
+      "sha256": "3b2d8b1ae301a200a6597061ecb2217bac53a92d2e454bd094bf1afbb28fca01",
+      "mb": 9.1
+    }
+  ]
+}
